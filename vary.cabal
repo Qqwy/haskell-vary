@@ -81,7 +81,7 @@ library
   if flag(aeson)
     cpp-options: -DFLAG_AESON
     build-depends:
-        aeson >=2.0.0 && <2.3
+        aeson >=2.0.0 && <2.4
   if flag(binary)
     cpp-options: -DFLAG_BINARY
     build-depends:
@@ -116,7 +116,7 @@ test-suite doctests
   if flag(aeson)
     cpp-options: -DFLAG_AESON
     build-depends:
-        aeson >=2.0.0 && <2.3
+        aeson >=2.0.0 && <2.4
   if flag(binary)
     cpp-options: -DFLAG_BINARY
     build-depends:
@@ -153,7 +153,7 @@ test-suite readme
   if flag(aeson)
     cpp-options: -DFLAG_AESON
     build-depends:
-        aeson >=2.0.0 && <2.3
+        aeson >=2.0.0 && <2.4
   if flag(binary)
     cpp-options: -DFLAG_BINARY
     build-depends:
@@ -177,7 +177,7 @@ test-suite vary-test
   ghc-options: -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -threaded -rtsopts -with-rtsopts=-N
   build-depends:
       QuickCheck >=2.12 && <2.16
-    , aeson >=2.0.0 && <2.3
+    , aeson >=2.0.0 && <2.4
     , base >=4.7 && <5
     , binary
     , bytestring
@@ -193,7 +193,7 @@ test-suite vary-test
   if flag(aeson)
     cpp-options: -DFLAG_AESON
     build-depends:
-        aeson >=2.0.0 && <2.3
+        aeson >=2.0.0 && <2.4
   if flag(binary)
     cpp-options: -DFLAG_BINARY
     build-depends:

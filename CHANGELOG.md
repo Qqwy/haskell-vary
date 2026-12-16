@@ -8,6 +8,7 @@ and this project adheres to the
 
 ## Unreleased
 
+- Raise the max bound of aeson. Before: >=2.0.0 && < 2.3. After: >=2.0.0 && < 2.4
 
 ## 0.1.1.3 - 2025-06-17
 
